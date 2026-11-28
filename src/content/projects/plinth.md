@@ -5,9 +5,9 @@ thumbnail: ../../assets/projects/plinth-members.png
 screenshots:
   - ../../assets/projects/plinth-members.png
   - ../../assets/projects/plinth-invitations.png
-  - ../../assets/projects/plinth-security.png
-  - ../../assets/projects/plinth-api-keys.png
   - ../../assets/projects/plinth-settings.png
+  - ../../assets/projects/plinth-api-keys.png
+  - ../../assets/projects/plinth-security.png
 githubUrl: https://github.com/jesseiancary/plinth
 liveUrl: https://plinth.jesseiancary.com
 tech:
